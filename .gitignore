@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+chroma_db/
+.cache/
+.DS_Store
