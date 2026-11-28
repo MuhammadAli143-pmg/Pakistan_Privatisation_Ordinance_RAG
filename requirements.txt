@@ -1,0 +1,8 @@
+gradio==5.49.1
+groq>=0.13.0,<1.0.0
+chromadb>=0.6.0,<2.0.0
+sentence-transformers>=3.3.0,<6.0.0
+pypdf>=5.1.0,<7.0.0
+python-docx>=1.1.2,<2.0.0
+pandas>=2.2.0,<3.0.0
+numpy<3.0.0
