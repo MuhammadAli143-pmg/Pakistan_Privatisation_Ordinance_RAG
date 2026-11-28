@@ -1,2 +1,0 @@
-# Add restricted words or phrases, one per line.
-# Lines beginning with # are ignored.
